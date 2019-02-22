@@ -32,7 +32,7 @@ Lightning talk registration will be open once speakers who converted their talk 
 
 You need to be there 20 minutes before your talk!
 
-### Lightning Talks - Sunday, Day 17, 2019
+### Lightning Talks - Sunday, March 17, 2019
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 10:00 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
@@ -47,4 +47,5 @@ You need to be there 20 minutes before your talk!
 | 10:45 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:50 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:55 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+
 11:00 End of lightning Talks
