@@ -1,0 +1,50 @@
+Please add your lightning talk for the [FOSSASIA](http://2019.fossasia.org) Summit 2019 [here](#schedule).
+
+## Description
+[Lightning Talks](http://en.wikipedia.org/wiki/Lightning_Talk) are short lectures (almost) any conference participant may give!
+
+## Content
+Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, software, hardware, system or technique! Pitch your projects and ideas or try to rally a crew of people to join you! Whatever you bring, make it quick! 
+
+## Timeslots
+
+Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of 5 minutes including setup.
+
+## Registration
+Lightning talk registration will be open once speakers who converted their talk to a lightning talk are on the list! There is also review to ensure the lightning talks rules (see below) are kept.
+
+**To submit your own Lightning Talk, there are several steps necessary:**
+
+1. Sign up as a user of this wiki ("Create account" link on the top right of the page)
+2. Fill in details here that describes your Lightning Talk
+3. Upload your slides somewhere and place a link to the slides into the lightning talks table
+4. One week before the event: Ensure the details are correct and the pdf is working
+
+**Some more rules:**
+
+* Technical talks are preferred (no sales pitches)
+* Only one lightning talk per person/project/group per day
+* PDF slides only
+* Final time slot assignment only if we have slides. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
+
+***
+## Schedule
+
+You need to be there 20 minutes before your talk!
+
+### Lightning Talks - Sunday, Day 17, 2019
+| Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+|---|---|---|---|---|---|---|
+| 10:00 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:05 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:10 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:15 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:20 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:25 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:30 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:35 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:40 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:45 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:50 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:55 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+11:00 End of lightning Talks
