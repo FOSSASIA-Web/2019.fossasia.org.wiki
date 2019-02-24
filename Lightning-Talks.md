@@ -35,8 +35,8 @@ You need to be there 20 minutes before your talk!
 ### Lightning Talks - Sunday, March 17, 2019
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 10:00 | Image Search using deep learning  | [Anurag Chatterjee](https://github.com/ace-racer)|  Technique, tools and evaluation | `deep-learning`, `images`, `machine-vision`| Links  | [Slides](https://drive.google.com/open?id=1U_rVJ65pGMde8AGs1zGH42GKBJM2DLjg)  |
-| 10:05 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:00 | Image Search using deep learning  | [Anurag Chatterjee](https://github.com/ace-racer)|  Technique, tools and evaluation | `deep-learning`, `images`, `machine-vision`| Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit#slide=id.gcb9a0b074_1_0)  |
+| 10:05 | Accelerated Mobile Pages  | [Bhanu Shukla](https://github.com/bhanushukla)|  Present, Past and Future of AMPs | `AMP`, `mobile-web`, `performance`  | Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit?usp=sharing)  |
 | 10:10 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:15 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:20 | The Borg Backup Project  | [Manuel Riel](https://github.com/m3nu/) |  Main features, related projects and opportunities for contributors.  | `backup`  | [Main website](https://borgbackup.readthedocs.io/en/stable/)  | [Slides](http://slides.com/thomaswaldmann/borg-35c3#/)  |
