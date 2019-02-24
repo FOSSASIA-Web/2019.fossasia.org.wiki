@@ -25,7 +25,7 @@ Lightning talk registration will be open once speakers who converted their talk 
 * Technical talks are preferred (no sales pitches)
 * Only one lightning talk per person/project/group per day
 * PDF slides only
-* Final time slot assignment only if we have slides. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
+* Final time slot assignment only if we have slides. Please add slides at least one week before the event. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
 
 ***
 ## Schedule
