@@ -39,7 +39,7 @@ You need to be there 20 minutes before your talk!
 | 10:05 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:10 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:15 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
-| 10:20 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:20 | The Borg Backup Project  | [Manuel Riel](https://github.com/m3nu/) |  Main features, related projects and opportunities for contributors.  | `backup`  | [Main website](https://borgbackup.readthedocs.io/en/stable/)  | [Slides](http://slides.com/thomaswaldmann/borg-35c3#/)  |
 | 10:25 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:30 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:35 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
