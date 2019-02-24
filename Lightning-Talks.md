@@ -35,7 +35,7 @@ You need to be there 20 minutes before your talk!
 ### Lightning Talks - Sunday, March 17, 2019
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 10:00 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:00 | Image Search using deep learning  | [Anurag Chatterjee](https://github.com/ace-racer)|  Technique, tools and evaluation | `deep-learning`, `images`, `machine-vision`| Links  | [Slides](https://drive.google.com/open?id=1U_rVJ65pGMde8AGs1zGH42GKBJM2DLjg)  |
 | 10:05 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:10 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:15 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
