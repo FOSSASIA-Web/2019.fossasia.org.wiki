@@ -40,7 +40,7 @@ You need to be there 20 minutes before your talk!
 | 10:10 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:15 | Eventyay Attendee Walkthrough  | [Nikit Bhandari](https://github.com/nikit19)| A walk through of the Android app | `Android`, `Mobile`,  | Links  | [Slides](https://docs.google.com/presentation/d/1MC9uQ1EU2eyqF2gaxrecdWO9JJ8nLhvPnC5LqpwFFgs/edit?usp=sharing)  |
 | 10:20 | The Borg Backup Project  | [Manuel Riel](https://github.com/m3nu/) |  Main features, related projects and opportunities for contributors.  | `backup`  | [Main website](https://borgbackup.readthedocs.io/en/stable/)  | [Slides](http://slides.com/thomaswaldmann/borg-35c3#/)  |
-| 10:25 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
+| 10:25 | Why GraphQL over REST  | [Anupam Dagar](https://github.com/Anupam-dagar) |  Comparing the two API methodologies | `GraphQL`, `REST`, `API`  | Links  | Slides  |
 | 10:30 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:35 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:40 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
