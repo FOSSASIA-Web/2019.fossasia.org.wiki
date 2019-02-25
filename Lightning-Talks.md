@@ -47,7 +47,5 @@ You need to be there 20 minutes before your talk!
 | 10:45 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:50 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:55 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
-| 11:00 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
-| 11:05 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 
-11:10 End of lightning Talks
+11:00 End of lightning Talks
