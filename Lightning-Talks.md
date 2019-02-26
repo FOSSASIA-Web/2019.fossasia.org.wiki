@@ -35,7 +35,7 @@ You need to be there 20 minutes before your talk!
 ### Lightning Talks - Sunday, March 17, 2019
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 10:00 | Image Search using deep learning  | [Anurag Chatterjee](https://github.com/ace-racer)|  Technique, tools and evaluation | `deep-learning`, `images`, `machine-vision`| Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit#slide=id.gcb9a0b074_1_0)  |
+| 10:00 | Image Search using deep learning  | [Anurag Chatterjee](https://github.com/ace-racer)|  Technique, tools and evaluation | `deep-learning`, `images`, `machine vision`| Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit#slide=id.gcb9a0b074_1_0)  |
 | 10:05 | Accelerated Mobile Pages  | [Bhanu Shukla](https://github.com/bhanushukla)|  Present, Past and Future of AMPs | `AMP`, `mobile-web`, `performance`  | Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit?usp=sharing)  |
 | 10:10 | The Trovu project  | [Georg Jähnig](https://github.com/georgjaehnig) |  Decentralized search tool via Git: features, usage, contribution opportunities | `web search`, `privacy`, `social`  | [Main website](https://trovu.net)  | Slides  |
 | 10:15 | Eventyay Attendee Walkthrough  | [Nikit Bhandari](https://github.com/nikit19)| A walk through of the Android app | `Android`, `Mobile`,  | Links  | [Slides](https://docs.google.com/presentation/d/1MC9uQ1EU2eyqF2gaxrecdWO9JJ8nLhvPnC5LqpwFFgs/edit?usp=sharing)  |
@@ -45,7 +45,7 @@ You need to be there 20 minutes before your talk!
 | 10:35 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:40 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:45 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
-| 10:50 | NASA SPACE APP CHALLENGE  | [Kapil Chaudhary](https://github.com/kapil706) |  App that can predicts HABs | `Firebase`,`Custom-Model`,`TensorFlow`  | [Youtube](https://www.youtube.com/channel/UCNGW5HufvOOtSl1A_G1BgvQ?view_as=subscriber)  | [Slides](https://docs.google.com/presentation/d/1MYfDKiy80K5dthoigactmLYDHf74KQELYs1o2bH59Ko/edit?usp=sharing) |
+| 10:50 | NASA SPACE APP CHALLENGE  | [Kapil Chaudhary](https://github.com/kapil706) |  App that can predicts HABs | `Firebase`,`Custom Model`,`TensorFlow`  | [Youtube](https://www.youtube.com/channel/UCNGW5HufvOOtSl1A_G1BgvQ?view_as=subscriber)  | [Slides](https://docs.google.com/presentation/d/1MYfDKiy80K5dthoigactmLYDHf74KQELYs1o2bH59Ko/edit?usp=sharing) |
 | 10:55 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 
 11:00 End of lightning Talks
