@@ -45,7 +45,7 @@ You need to be there 20 minutes before your talk!
 | 10:35 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:40 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 | 10:45 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
-| 10:50 | NASA SPACE APP CHALLENGE  | [Kapil Chaudhary](https://github.com/kapil706) |  App that can predicts HABs | `Firebase`,`Custom Model`,`TensorFlow`  | [Youtube](https://www.youtube.com/channel/UCNGW5HufvOOtSl1A_G1BgvQ?view_as=subscriber)  | [Slides](https://docs.google.com/presentation/d/1MYfDKiy80K5dthoigactmLYDHf74KQELYs1o2bH59Ko/edit?usp=sharing) |
+| 10:50 | NASA Space App Challenge  | [Kapil Chaudhary](https://github.com/kapil706) |  App that can predicts HABs | `Firebase`,`Custom Model`,`TensorFlow`  | [Youtube](https://www.youtube.com/channel/UCNGW5HufvOOtSl1A_G1BgvQ?view_as=subscriber)  | [Slides](https://docs.google.com/presentation/d/1MYfDKiy80K5dthoigactmLYDHf74KQELYs1o2bH59Ko/edit?usp=sharing) |
 | 10:55 | Title  | Name and Link to Profile |  Description | Tags  | Links  | Slides  |
 
 11:00 End of lightning Talks
