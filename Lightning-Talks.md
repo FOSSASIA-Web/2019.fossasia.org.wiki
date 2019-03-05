@@ -50,7 +50,7 @@ You need to be there 20 minutes before your talk!
 | 11:00 | POLLBLOCK  | [Yoshitha Chowdary](https://github.com/Yoshitha-y)|  Online Poll/Survey application | `Blockchain` | Links  | [Slides](https://drive.google.com/file/d/0B00dEBdliYAHTjVGdGN6enAySHJTUTBUNWtxYXBkVTZqeUhr/view?usp=sharing)  |
 | 11:05 | PartnerInCrime   | [Kalidindi Sahitya Lakshmi](https://github.com/Sahitya-K)|  Making criminal records digitalised | `Blockchain`, `IOT`| Links  | [Slides](https://drive.google.com/file/d/0B1WBbKp6pS1SVEJtVVhpbGdiVFJOMDN1VDlldGhpbXQ3YzFR/view?usp=sharing)  |
 | 11:10 | AgroBot- for Agriculture | [Niharika Vadluri](https://github.com/Niharika248)| Agricultural Bot for Geological and Geographical conditions detection for farming | `MatLab`, `IOT`, `python`, `opencv`, `here-geocoder` | Links  | [Slides](https://docs.google.com/presentation/d/10zLRlvjbrilRe8maamtX82vWHLN7XaYTQkPWwGE497Q/edit?usp=sharing)|
-| 11:15 | AI Instructor  | [Neelima Mukku](https://github.com/neelimamukku)| AI Instructor | `AI`, 'python', 'face recognition', 'emotion detection' | Links  | [Slides](https://drive.google.com/open?id=1zQasD7t89JZGrHjvwZGcSICr0HwqtbFW)|
+| 11:15 | AI Instructor  | [Neelima Mukku](https://github.com/neelimamukku)| Instructor which intelligently helps in the monitoring students | `AI`, 'python', 'face recognition', 'emotion detection' | Links  | [Slides](https://drive.google.com/open?id=1zQasD7t89JZGrHjvwZGcSICr0HwqtbFW)|
 
 
 11:00 End of lightning Talks
