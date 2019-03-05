@@ -49,6 +49,6 @@ You need to be there 20 minutes before your talk!
 | 10:55 | Chatbot-A Serverless approach  | [Vaibhav Singh](https://github.com/vaibhavsingh97) |  A chatbot which is serverless 😛  | `cloud`, `serverless`, `python`, `chatbot`  | [GitHub](https://github.com/vaibhavsingh97/serverless-chatbot-demo)  | [Slides](https://docs.google.com/presentation/d/1Cu8tLkHLyYhQN8Ix7N2TBkhhlbDskSEPnBPjFAmhxbU/edit?usp=sharing)  |
 | 11:00 | POLLBLOCK  | [Yoshitha Chowdary](https://github.com/Yoshitha-y)|  Online Poll/Survey application | `Blockchain` | Links  | [Slides](https://drive.google.com/file/d/0B00dEBdliYAHTjVGdGN6enAySHJTUTBUNWtxYXBkVTZqeUhr/view?usp=sharing)  |
 | 11:05 | PartnerInCrime   | [Kalidindi Sahitya Lakshmi](https://github.com/Sahitya-K)|  Making criminal records digitalised | `Blockchain`, `IOT`| Links  | [Slides](https://drive.google.com/file/d/0B1WBbKp6pS1SVEJtVVhpbGdiVFJOMDN1VDlldGhpbXQ3YzFR/view?usp=sharing)  |
-| 11:10 | AgroBot- for Agriculture | [Niharika Vadluri](https://github.com/Niharika248)| Agricultural Bot for Geological and Geographical conditions detection for farming| `MatLab`, `IOT`, 'Here-Geocoder', 'RaspberryPi','Clarifi'| Links  | [Slides]
-(https://docs.google.com/presentation/d/10zLRlvjbrilRe8maamtX82vWHLN7XaYTQkPWwGE497Q/edit?usp=sharing) |
+| 11:10 | AgroBot- for Agriculture | [Niharika Vadluri](https://github.com/Niharika248)| Agricultural Bot for Geological and Geographical conditions detection for farming | `MatLab`, `IOT`| Links  | [Slides](https://docs.google.com/presentation/d/10zLRlvjbrilRe8maamtX82vWHLN7XaYTQkPWwGE497Q/edit?usp=sharing)|
+
 11:00 End of lightning Talks
