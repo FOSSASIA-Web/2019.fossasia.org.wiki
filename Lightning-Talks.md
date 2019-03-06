@@ -8,7 +8,7 @@ Bring your infectious enthusiasm to an audience with a short attention span! Dis
 
 ## Timeslots
 
-Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of 5 minutes including setup.
+Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of 5 minutes including setup. We have assigned one hour slot according to the people who indicated their interest to the team to give a lightning slot. First come, first serve.
 
 ## Registration
 Lightning talk registration will be open once speakers who converted their talk to a lightning talk are on the list! There is also review to ensure the lightning talks rules (see below) are kept.
