@@ -8,7 +8,7 @@ Bring your infectious enthusiasm to an audience with a short attention span! Dis
 
 ## Timeslots
 
-Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of 5 minutes including setup. We have assigned one hour slot according to the people who indicated their interest to the team to give a lightning slot. First come, first serve.
+Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of 5 minutes including setup (but note that you won't be able to connect your laptop to the projector). We have assigned one hour slot according to the people who indicated their interest to the team to give a lightning slot. First come, first serve.
 
 ## Registration
 Lightning talk registration will be open once speakers who converted their talk to a lightning talk are on the list! There is also review to ensure the lightning talks rules (see below) are kept.
@@ -17,15 +17,15 @@ Lightning talk registration will be open once speakers who converted their talk 
 
 1. Sign up as a user of this wiki ("Create account" link on the top right of the page)
 2. Fill in details here that describes your Lightning Talk
-3. Upload your slides somewhere and place a link to the slides into the lightning talks table
+3. **Upload your slides** somewhere and place a link to the slides into the lightning talks table. If you don't put your slides here then they won't be displayed, you'll just have an identification slide on the day.
 4. One week before the event: Ensure the details are correct and the pdf is working
 
 **Some more rules:**
 
 * Technical talks are preferred (no sales pitches)
 * Only one lightning talk per person/project/group per day
-* PDF slides only
-* Final time slot assignment only if we have slides. Please add slides at least one week before the event. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
+* **PDF slides only**
+* Final time slot assignment **only if we receive your slides**. Please add slides at least one week before the event. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
 * Please also sign up for the lightning talk on [meetup.com](https://www.meetup.com/FOSSASIA-Singapore-Open-Technology-Meetup/events/258798747/) and invite your friends
 ***
 ## Schedule
