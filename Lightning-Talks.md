@@ -54,7 +54,7 @@ You need to be there 20 minutes before your talk!
 
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| --:00 | PollBlock  | [Yoshitha Chowdary](https://github.com/Yoshitha-y)|  Online Poll/Survey application  | `Blockchain` | Links  | [Slides](https://drive.google.com/file/d/0B00dEBdliYAHTjVGdGN6enAySHJTUTBUNWtxYXBkVTZqeUhr/view?usp=sharing)  |
+| --:00 | PollBlock  | [Yoshitha Chowdary](https://github.com/Yoshitha-y)|  Online Poll/Survey application  | `Blockchain` | Links  | [Slides](https://docs.google.com/presentation/d/1tGNF_qrt7qUS6HgzVcz-8OYinI0cd_6mN0PatBBFFxw/edit?usp=sharing)  |
 | --:05 | PartnerInCrime   | [Kalidindi Sahitya Lakshmi](https://github.com/Sahitya-K)|  Making criminal records digitalised | `Blockchain`, `IOT`| Links  | [Slides](https://drive.google.com/file/d/0B1WBbKp6pS1SVEJtVVhpbGdiVFJOMDN1VDlldGhpbXQ3YzFR/view?usp=sharing)  |
 | --:10 | AI Instructor  | [Neelima Mukku](https://github.com/neelimamukku)| Instructor which intelligently helps in the monitoring students | `AI`, `python`, `face recognition`, `emotion detection` | Links  | [Slides](https://drive.google.com/open?id=1zQasD7t89JZGrHjvwZGcSICr0HwqtbFW)|
 | --:15 | Real-time Web Applications with GraphQL  | [Daniel Phiri](https://github.com/malgamves)| Quick guide to the nuaces of buildung real-time web apps with GraphQL | `Web`, `GraphQL`, `JavaScript` | Links  | [Slides](https://docs.google.com/presentation/d/1psZDmenPtwBQMMZCpNdVoOE47aH5e_j1g61Gfn_VriE/edit?usp=sharing)|
