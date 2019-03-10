@@ -35,7 +35,7 @@ You need to be there 20 minutes before your talk!
 ### Lightning Talks - Sunday, March 17, 2019
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 10:00 |   | |   | |   | |
+| 10:00 | Revamping SUSI.AI  | [Arundhati Gupta](https://github.com/arundhati24) | All about the revamping of SUSI.AI Android app over a period of one year  | `SUSI.AI`, `Android`, `AI` | Links | [Slides](https://docs.google.com/presentation/d/1PATCznLHeHDxWqdTvH82IQWQm6p4TbzAdsoxiUuVqGM/edit?usp=sharing) |
 | 10:05 | Accelerated Mobile Pages  | [Bhanu Shukla](https://github.com/bhanushukla)|  Present, Past and Future of AMPs | `AMP`, `mobile-web`, `performance`  | Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit?usp=sharing)  |
 | 10:10 | The Trovu project  | [Georg Jähnig](https://github.com/georgjaehnig) |  Decentralized search tool via Git: features, usage, contribution opportunities | `web search`, `privacy`, `social`  | [Main website](https://trovu.net)  | [Slides](https://github.com/trovu/trovu.github.io/raw/master/presentations/fossasia.pdf)  |
 | 10:15 | Eventyay Attendee Walkthrough  | [Nikit Bhandari](https://github.com/nikit19)| A walk through of the Android app | `Android`, `Mobile`,  | Links  | [Slides](https://docs.google.com/presentation/d/1MC9uQ1EU2eyqF2gaxrecdWO9JJ8nLhvPnC5LqpwFFgs/edit?usp=sharing)  |
@@ -58,4 +58,3 @@ You need to be there 20 minutes before your talk!
 | --:05 | PartnerInCrime   | [Kalidindi Sahitya Lakshmi](https://github.com/Sahitya-K)|  Making criminal records digitalised | `Blockchain`, `IOT`| Links  | [Slides](https://drive.google.com/file/d/0B1WBbKp6pS1SVEJtVVhpbGdiVFJOMDN1VDlldGhpbXQ3YzFR/view?usp=sharing)  |
 | --:10 | AI Instructor  | [Neelima Mukku](https://github.com/neelimamukku)| Instructor which intelligently helps in the monitoring students | `AI`, `python`, `face recognition`, `emotion detection` | Links  | [Slides](https://drive.google.com/open?id=1zQasD7t89JZGrHjvwZGcSICr0HwqtbFW)|
 | --:15 | Real-time Web Applications with GraphQL  | [Daniel Phiri](https://github.com/malgamves)| Quick guide to the nuaces of buildung real-time web apps with GraphQL | `Web`, `GraphQL`, `JavaScript` | Links  | [Slides](https://docs.google.com/presentation/d/1psZDmenPtwBQMMZCpNdVoOE47aH5e_j1g61Gfn_VriE/edit?usp=sharing)|
-| --:20 | Revamping SUSI.AI | [Arundhati Gupta](https://github.com/arundhati24)| All about the revamping of SUSI.AI Android app over a period of one year | `SUSI.AI`, `Android`, `AI` | Links  | [Slides](https://docs.google.com/presentation/d/1PATCznLHeHDxWqdTvH82IQWQm6p4TbzAdsoxiUuVqGM/edit?usp=sharing)|
