@@ -3,6 +3,9 @@ Please add your lightning talk for the [FOSSASIA](http://2019.fossasia.org) Summ
 ## Description
 [Lightning Talks](http://en.wikipedia.org/wiki/Lightning_Talk) are short lectures (almost) any conference participant may give!
 
+## Summit Schedule
+The lightning talks are also listed in the summit schedule here: https://2019.fossasia.org/event/schedule.html#5235
+
 ## Content
 Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, software, hardware, system or technique! Pitch your projects and ideas or try to rally a crew of people to join you! Whatever you bring, make it quick! 
 
@@ -54,6 +57,8 @@ You need to be there 20 minutes before your talk!
 11:15 End of lightning Talks
 
 ### Wait List
+
+In previous editions of FOSSASIA Lightning Talks some people were not able to give their talk. Therefore stay tuned if you are on the wait list and be there to jump in if a slot becomes available.
 
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
