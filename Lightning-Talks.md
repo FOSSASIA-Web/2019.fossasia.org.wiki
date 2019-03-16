@@ -38,7 +38,7 @@ You need to be there 20 minutes before your talk!
 ### Lightning Talks - Sunday, March 17, 2019
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 10:00 | Revamping SUSI.AI  | [Arundhati Gupta](https://github.com/arundhati24) | All about the revamping of SUSI.AI Android app over a period of one year  | `SUSI.AI`, `Android`, `AI` | Links | [Slides](https://docs.google.com/presentation/d/1PATCznLHeHDxWqdTvH82IQWQm6p4TbzAdsoxiUuVqGM/edit?usp=sharing) |
+| 10:00 | Revamping SUSI.AI  | [Arundhati Gupta](https://github.com/arundhati24) | All about the revamping of SUSI.AI Android app over a period of one year  | `SUSI.AI`, `Android`, `AI` | Links | [Slides](https://drive.google.com/open?id=1abuEagoQL3HJSaoEjqhxmenKdARpjZ6k) |
 | 10:05 | Accelerated Mobile Pages  | [Bhanu Shukla](https://github.com/bhanushukla)|  Present, Past and Future of AMPs | `AMP`, `mobile-web`, `performance`  | Links  | [Slides](https://docs.google.com/presentation/d/10BIsf95V3sbcm2zHPRskcfi99OTBMo-JMJEM8jqUbwU/edit?usp=sharing)  |
 | 10:10 | The Trovu project  | [Georg Jähnig](https://github.com/georgjaehnig) |  Decentralized search tool via Git: features, usage, contribution opportunities | `web search`, `privacy`, `social`  | [Main website](https://trovu.net)  | [Slides](https://github.com/trovu/trovu.github.io/raw/master/presentations/fossasia.pdf)  |
 | 10:15 | Eventyay Attendee Walkthrough  | [Nikit Bhandari](https://github.com/nikit19)| A walk through of the Android app | `Android`, `Mobile`,  | Links  | [Slides](https://docs.google.com/presentation/d/1MC9uQ1EU2eyqF2gaxrecdWO9JJ8nLhvPnC5LqpwFFgs/edit?usp=sharing)  |
